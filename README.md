@@ -12,7 +12,7 @@ El módulo recorre el tratamiento de la información con lenguajes de marcas: fu
 | [UP02](UP02.md) | HTML I |
 | [UP03](UP03.md) | HTML II |
 | [UP04](UP04.md) | Hojas de estilos I |
-| UP05 | Hojas de estilos II |
+| [UP05](UP05.md) | Hojas de estilos II |
 | UP06 | Hojas de estilos III |
 | UP07 | Almacenamiento de la información |
 | UP08 | Consulta y conversión de información |
