@@ -468,3 +468,15 @@ Sin el bonus del camino A: el parallax y Grid ya forman parte de los extras.
 > - Bitácora (`REFLEXION.md`) y pieza propia entregadas.
 > - Vídeo de la presentación entregado.
 > - No es un *zero-shot*: hay referencias, iteraciones y revisión propia, visibles en el historial, la bitácora y la presentación.
+
+## TL;DR: entregables
+
+Todo se entrega como enlaces en la tarea de Aules del espacio de **Proyecto Intermodular** (solo si no lo cursas, en la de LMSGI: ver [dónde se entrega](#dónde-se-entrega)).
+
+- **Camino A (sin IA, o con la IA solo como tutor):**
+  - El enlace al monorepo. Lo demás ya lo miro yo allí.
+  - Si la has publicado en GitHub Pages, el enlace a la web publicada.
+- **Camino B (con IA):**
+  - El enlace al monorepo.
+  - El enlace a la web publicada en GitHub Pages.
+  - El enlace al vídeo de YouTube.
