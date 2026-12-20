@@ -1,10 +1,13 @@
 # Actividades formativas de la UP07
 
+> [!IMPORTANT]
+> Estas actividades **NO son evaluables** y **no hay que entregarlas**: no hay ninguna tarea en Aules para subirlas. Sirven para asimilar correctamente los contenidos de la unidad, y siguen el **formato de las preguntas prácticas del examen**, así que insisto en la importancia de realizarlas. Por supuesto quedo a vuestra disposición para cualquier duda que tengáis.
+
 ## Actividad formativa: Explorando XML, DTD y JSON con Pokémon
 
 El profesor Oak quiere diseñar un sistema que permita a los entrenadores compartir información sobre sus Pokémon de manera estructurada utilizando mecanismos de la web. Para ello, te ha contratado como analista a fin de que modeles la información utilizando XML y DTD, y que después la pases a JSON.
 
-Es una actividad práctica **formativa**: no se entrega ni cuenta para la nota. Su objetivo es que practiques la creación de documentos XML, DTD y JSON a partir de un conjunto de reglas, que es justo lo que te puedo preguntar en el examen. Si te atascas o tienes cualquier duda, pregúntame.
+El objetivo es que practiques la creación de documentos XML, DTD y JSON a partir de un conjunto de reglas, que es justo lo que te puedo preguntar en el examen.
 
 ## Parte 1: XML y DTD
 
