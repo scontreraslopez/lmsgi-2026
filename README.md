@@ -6,28 +6,30 @@ El módulo recorre el tratamiento de la información con lenguajes de marcas: fu
 
 ## Índice de unidades
 
-| UP | Unidad |
-|---|---|
-| [UP01](UP01.md) | Lenguajes de marcas y HTML inicial |
-| [UP02](UP02.md) | HTML I |
-| [UP03](UP03.md) | HTML II |
-| [UP04](UP04.md) | Hojas de estilos I |
-| [UP05](UP05.md) | Hojas de estilos II |
-| UP06 | Hojas de estilos III |
-| UP07 | Almacenamiento de la información |
-| UP08 | Consulta y conversión de información |
-| UP09 | Gestión de la información |
-| UP10 | Lenguajes de script I |
-| UP11 | Lenguajes de script II |
-| UP12 | Sistema empresarial de gestión de la información I |
-| UP13 | Sistema empresarial de gestión de la información II |
+Las actividades **formativas** no se entregan ni cuentan para la nota, pero son la mejor preparación para el examen. Las **evaluables** se entregan en Aules.
+
+| UP | Unidad | Actividades |
+|---|---|---|
+| [UP01](UP01.md) | Lenguajes de marcas y HTML inicial | |
+| [UP02](UP02.md) | HTML I | [Formativas](UP02.md#actividades-formativas-de-la-unidad) |
+| [UP03](UP03.md) | HTML II | [Evaluable](UP03.md#práctica-evaluable-de-la-unidad) |
+| [UP04](UP04.md) | Hojas de estilos I | [Formativas](UP04.md#actividades-formativas-de-la-unidad) |
+| [UP05](UP05.md) | Hojas de estilos II | |
+| [UP06](UP06.md) | Hojas de estilos III | [Formativa](UP06.md#actividad-el-club-de-escalada-granito-versión-completa) · [Evaluable](UP06-actividad.md) |
+| [UP07](UP07.md) | Almacenamiento de la información | [Formativa](UP07-actividades-formativas.md) |
+| UP08 | Consulta y conversión de información | |
+| UP09 | Gestión de la información | |
+| UP10 | Lenguajes de script I | |
+| UP11 | Lenguajes de script II | |
+| UP12 | Sistema empresarial de gestión de la información I | |
+| UP13 | Sistema empresarial de gestión de la información II | |
 
 ## Entorno de trabajo
 
 - Aules como aula virtual;
 - **Visual Studio Code** como editor principal, con extensiones como Live Server o Live Preview y abreviaturas **Emmet**;
 - navegador web y sus **herramientas de desarrollo**;
-- validadores del **W3C** para HTML y CSS, y validación de XML contra **DTD** y **XML Schema**;
+- validadores del **W3C** para HTML y CSS, y validación de XML contra **DTD** y **XML Schema** con la extensión **XML de Red Hat** para VS Code;
 - procesadores de **XPath**, **XSLT** y **XQuery**;
 - **JavaScript** en el navegador para la interactividad y la manipulación del DOM;
 - **XAMPP**/**Docker** y **WordPress** para las unidades de sistemas de gestión de la información.
